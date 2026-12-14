@@ -1,0 +1,94 @@
+{
+  "generado_el": "2026-12-14T20:10:58+00:00",
+  "errores_fuentes": {
+    "https://o2online.es/fibra-y-movil/": "HTTP Error 405: Not Allowed",
+    "https://www.amazon.es/amazonprime/260-5253189-4846669": "HTTP Error 429: Too Many Requests",
+    "https://www.disneyplus.com/es-es/video/dca3cab3-c16a-4b92-ace4-d4a2db0db951": "HTTP Error 404: Not Found"
+  },
+  "ofertas": [
+    {
+      "id": "digi-smart-500-25",
+      "estado": "verificado"
+    },
+    {
+      "id": "digi-smart-500-50",
+      "estado": "verificado"
+    },
+    {
+      "id": "digi-smart-750-50",
+      "estado": "verificado"
+    },
+    {
+      "id": "o2-600-60",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "o2-600-10-40",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "o2-1000-120",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "jazztel-600-50",
+      "estado": "verificado"
+    },
+    {
+      "id": "jazztel-600-80-2",
+      "estado": "verificado"
+    },
+    {
+      "id": "jazztel-600-120-2",
+      "estado": "verificado"
+    },
+    {
+      "id": "jazztel-1000-50",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "netflix-ads",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "disney-ads",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "disney-standard",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "disney-premium",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "spotify-individual",
+      "estado": "verificado"
+    },
+    {
+      "id": "spotify-student",
+      "estado": "verificado"
+    },
+    {
+      "id": "spotify-duo",
+      "estado": "verificado"
+    },
+    {
+      "id": "spotify-family",
+      "estado": "verificado"
+    },
+    {
+      "id": "apple-tv",
+      "estado": "verificado"
+    },
+    {
+      "id": "amazon-prime-month",
+      "estado": "pendiente_revision"
+    },
+    {
+      "id": "amazon-prime-year",
+      "estado": "pendiente_revision"
+    }
+  ]
+}
