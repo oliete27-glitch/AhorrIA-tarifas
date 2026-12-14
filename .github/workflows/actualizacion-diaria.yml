@@ -9,19 +9,19 @@ permissions:
   contents: write
 
 concurrency:
-  group: ahorria-actualizacion
+  group: ahorria-actualizacion-main
   cancel-in-progress: false
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
+          persist-credentials: true
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -31,29 +31,34 @@ jobs:
       - name: Revisar fuentes oficiales y generar catalogo
         run: python scripts/actualizar_catalogo.py
 
-      - name: Publicar cambios
+      - name: Publicar resultados con sincronizacion segura V3
         shell: bash
         run: |
-          set -e
-
+          set -euo pipefail
+          echo 'AHORRIA_PUBLICACION_V3_ACTIVA'
+          mkdir -p "$RUNNER_TEMP/ahorria"
+          cp catalogo.json "$RUNNER_TEMP/ahorria/catalogo.json"
+          cp informe_revision.json "$RUNNER_TEMP/ahorria/informe_revision.json"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-
-          git add catalogo.json informe_revision.json
-
-          if git diff --cached --quiet; then
-            echo "No hay cambios que publicar."
-            exit 0
-          fi
-
-          git commit -m "Revision diaria de ofertas AhorrIA"
-
-          echo "Sincronizando con GitHub..."
-
-          git pull --rebase origin main
-
-          echo "Publicando catalogo actualizado..."
-
-          git push origin HEAD:main
-
-          echo "Publicacion completada correctamente. "
+          for intento in 1 2 3; do
+            echo "Sincronizando main (intento $intento de 3)"
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$RUNNER_TEMP/ahorria/catalogo.json" catalogo.json
+            cp "$RUNNER_TEMP/ahorria/informe_revision.json" informe_revision.json
+            git add catalogo.json informe_revision.json
+            if git diff --cached --quiet; then
+              echo 'No hay cambios que publicar.'
+              exit 0
+            fi
+            git commit -m 'Revision diaria de ofertas AhorrIA'
+            if git push origin HEAD:main; then
+              echo 'AHORRIA_PUBLICACION_V3_CORRECTA'
+              exit 0
+            fi
+            echo 'La rama cambio durante la publicacion; reintentando.'
+            sleep 3
+          done
+          echo 'No se pudo publicar tras 3 intentos.' >&2
+          exit 1
