@@ -1,9 +1,9 @@
 {
-  "generado_el": "2026-12-14T20:10:58+00:00",
+  "generado_el": "2026-12-14T21:02:36+00:00",
   "errores_fuentes": {
-    "https://o2online.es/fibra-y-movil/": "HTTP Error 405: Not Allowed",
-    "https://www.amazon.es/amazonprime/260-5253189-4846669": "HTTP Error 429: Too Many Requests",
-    "https://www.disneyplus.com/es-es/video/dca3cab3-c16a-4b92-ace4-d4a2db0db951": "HTTP Error 404: Not Found"
+    "https://o2online.es/ayuda/tarifas-o2/": "HTTP Error 405: Not Allowed",
+    "https://www.cdn.amazon.es/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cdn.amazon.es'. (_ssl.c:1011)>",
+    "https://www.disneyplus.com/es-es/video/8efd66b4-2733-48a9-bfe6-7aea092a8b72": "HTTP Error 404: Not Found"
   },
   "ofertas": [
     {
