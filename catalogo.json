@@ -1,0 +1,11 @@
+{
+  "app": "AhorrIA",
+  "version": "1.0",
+  "ultima_actualizacion": null,
+  "moneda": "EUR",
+  "tarifas": {
+    "electricidad": [],
+    "fibra_movil": [],
+    "streaming": []
+  }
+}
