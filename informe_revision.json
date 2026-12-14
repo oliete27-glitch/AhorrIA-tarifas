@@ -1,5 +1,5 @@
 {
-  "generado_el": "2026-12-14T21:02:36+00:00",
+  "generado_el": "2026-12-14T21:07:56+00:00",
   "errores_fuentes": {
     "https://o2online.es/ayuda/tarifas-o2/": "HTTP Error 405: Not Allowed",
     "https://www.cdn.amazon.es/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cdn.amazon.es'. (_ssl.c:1011)>",
@@ -44,7 +44,7 @@
     },
     {
       "id": "jazztel-1000-50",
-      "estado": "pendiente_revision"
+      "estado": "verificado"
     },
     {
       "id": "netflix-ads",
