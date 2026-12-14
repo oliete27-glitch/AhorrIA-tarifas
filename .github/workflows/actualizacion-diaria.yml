@@ -1,26 +1,59 @@
 name: AhorrIA - revision diaria
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '30 5 * * *'
+
 permissions:
   contents: write
+
+concurrency:
+  group: ahorria-actualizacion
+  cancel-in-progress: false
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Revisar fuentes oficiales y generar catalogo
         run: python scripts/actualizar_catalogo.py
+
       - name: Publicar cambios
+        shell: bash
         run: |
+          set -e
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
           git add catalogo.json informe_revision.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Revision diaria de ofertas AhorrIA'
-            git push
+
+          if git diff --cached --quiet; then
+            echo "No hay cambios que publicar."
+            exit 0
           fi
+
+          git commit -m "Revision diaria de ofertas AhorrIA"
+
+          echo "Sincronizando con GitHub..."
+
+          git pull --rebase origin main
+
+          echo "Publicando catalogo actualizado..."
+
+          git push origin HEAD:main
+
+          echo "Publicacion completada correctamente."
