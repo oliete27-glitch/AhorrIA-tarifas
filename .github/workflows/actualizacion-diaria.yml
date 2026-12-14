@@ -56,4 +56,4 @@ jobs:
 
           git push origin HEAD:main
 
-          echo "Publicacion completada correctamente."
+          echo "Publicacion completada correctamente. "
