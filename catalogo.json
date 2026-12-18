@@ -2,7 +2,7 @@
   "app": "AhorrIA",
   "version": "2.1",
   "moneda": "EUR",
-  "generado_el": "2026-12-17T06:07:40+00:00",
+  "generado_el": "2026-12-18T06:05:04+00:00",
   "aviso": "Mostrar como actuales solo ofertas verificadas recientemente. Confirmar cobertura, condiciones y promociones.",
   "tarifas": {
     "electricidad": [],
@@ -19,7 +19,7 @@
         "permanencia_meses": 3,
         "fuente_url": "https://www.digimobil.es/fibra-movil",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "digi-smart-500-50",
@@ -33,7 +33,7 @@
         "permanencia_meses": 3,
         "fuente_url": "https://www.digimobil.es/fibra-movil",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "digi-smart-750-50",
@@ -47,7 +47,7 @@
         "permanencia_meses": 3,
         "fuente_url": "https://www.digimobil.es/fibra-movil",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "o2-600-60",
@@ -103,7 +103,7 @@
         "permanencia_meses": 12,
         "fuente_url": "https://www.jazztel.com/tarifas",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "jazztel-600-80-2",
@@ -117,7 +117,7 @@
         "permanencia_meses": 12,
         "fuente_url": "https://www.jazztel.com/tarifas",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "jazztel-600-120-2",
@@ -131,7 +131,7 @@
         "permanencia_meses": 12,
         "fuente_url": "https://www.jazztel.com/tarifas",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "jazztel-1000-50",
@@ -145,7 +145,7 @@
         "permanencia_meses": 12,
         "fuente_url": "https://www.jazztel.com/tarifas",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       }
     ],
     "streaming": [
@@ -203,7 +203,7 @@
         "promocion_condiciones": "Solo nuevos usuarios elegibles",
         "fuente_url": "https://www.spotify.com/es/premium/",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "spotify-student",
@@ -213,7 +213,7 @@
         "precio_mensual_eur": 6.49,
         "fuente_url": "https://www.spotify.com/es/premium/",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "spotify-duo",
@@ -223,7 +223,7 @@
         "precio_mensual_eur": 16.99,
         "fuente_url": "https://www.spotify.com/es/premium/",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "spotify-family",
@@ -233,7 +233,7 @@
         "precio_mensual_eur": 20.99,
         "fuente_url": "https://www.spotify.com/es/premium/",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "apple-tv",
@@ -243,7 +243,7 @@
         "precio_mensual_eur": 9.99,
         "fuente_url": "https://www.apple.com/es/apple-tv/",
         "estado": "verificado",
-        "verificado_el": "2026-12-17T06:07:40+00:00"
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "amazon-prime-month",
@@ -252,8 +252,8 @@
         "nombre": "Prime mensual (incluye Prime Video)",
         "precio_mensual_eur": 4.99,
         "fuente_url": "https://www.cdn.amazon.es/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
-        "estado": "pendiente_revision",
-        "ultima_verificacion_valida": null
+        "estado": "verificado",
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       },
       {
         "id": "amazon-prime-year",
@@ -262,8 +262,8 @@
         "nombre": "Prime anual (incluye Prime Video)",
         "precio_anual_eur": 49.9,
         "fuente_url": "https://www.cdn.amazon.es/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
-        "estado": "pendiente_revision",
-        "ultima_verificacion_valida": null
+        "estado": "verificado",
+        "verificado_el": "2026-12-18T06:05:04+00:00"
       }
     ]
   }
