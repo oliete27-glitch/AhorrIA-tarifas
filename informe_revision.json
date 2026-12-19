@@ -1,7 +1,8 @@
 {
-  "generado_el": "2026-12-18T06:05:04+00:00",
+  "generado_el": "2026-12-19T05:59:06+00:00",
   "errores_fuentes": {
     "https://o2online.es/ayuda/tarifas-o2/": "HTTP Error 405: Not Allowed",
+    "https://www.cdn.amazon.es/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cdn.amazon.es'. (_ssl.c:1011)>",
     "https://www.disneyplus.com/es-es/video/8efd66b4-2733-48a9-bfe6-7aea092a8b72": "HTTP Error 404: Not Found"
   },
   "ofertas": [
@@ -83,11 +84,11 @@
     },
     {
       "id": "amazon-prime-month",
-      "estado": "verificado"
+      "estado": "pendiente_revision"
     },
     {
       "id": "amazon-prime-year",
-      "estado": "verificado"
+      "estado": "pendiente_revision"
     }
   ]
 }
