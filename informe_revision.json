@@ -1,9 +1,8 @@
 {
-  "generado_el": "2026-12-24T06:14:44+00:00",
+  "generado_el": "2026-12-25T06:17:00+00:00",
   "errores_fuentes": {
-    "https://www.cdn.amazon.es/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cdn.amazon.es'. (_ssl.c:1011)>",
-    "https://www.disneyplus.com/es-es/video/8efd66b4-2733-48a9-bfe6-7aea092a8b72": "HTTP Error 404: Not Found",
-    "https://www.jazztel.com/tarifas": "HTTP Error 404: Not Found"
+    "https://o2online.es/ayuda/tarifas-o2/": "HTTP Error 405: Not Allowed",
+    "https://www.disneyplus.com/es-es/video/8efd66b4-2733-48a9-bfe6-7aea092a8b72": "HTTP Error 404: Not Found"
   },
   "ofertas": [
     {
@@ -20,31 +19,31 @@
     },
     {
       "id": "o2-600-60",
-      "estado": "verificado"
+      "estado": "pendiente_revision"
     },
     {
       "id": "o2-600-10-40",
-      "estado": "verificado"
+      "estado": "pendiente_revision"
     },
     {
       "id": "o2-1000-120",
-      "estado": "verificado"
+      "estado": "pendiente_revision"
     },
     {
       "id": "jazztel-600-50",
-      "estado": "pendiente_revision"
+      "estado": "verificado"
     },
     {
       "id": "jazztel-600-80-2",
-      "estado": "pendiente_revision"
+      "estado": "verificado"
     },
     {
       "id": "jazztel-600-120-2",
-      "estado": "pendiente_revision"
+      "estado": "verificado"
     },
     {
       "id": "jazztel-1000-50",
-      "estado": "pendiente_revision"
+      "estado": "verificado"
     },
     {
       "id": "netflix-ads",
@@ -84,11 +83,11 @@
     },
     {
       "id": "amazon-prime-month",
-      "estado": "pendiente_revision"
+      "estado": "verificado"
     },
     {
       "id": "amazon-prime-year",
-      "estado": "pendiente_revision"
+      "estado": "verificado"
     }
   ]
 }
